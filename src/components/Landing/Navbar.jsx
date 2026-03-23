@@ -64,9 +64,12 @@ export default function Navbar() {
             <button className="hover:text-[#9D7E9E] transition" aria-label="Cart">
               <LuShoppingCart />
             </button>
+            <NavLink to={"/login"}>
+
             <button className="hover:text-[#9D7E9E] transition" aria-label="Account">
               👤
             </button>
+            </NavLink>
           </div>
         </nav>
       </header>
